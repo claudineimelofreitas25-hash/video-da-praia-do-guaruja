@@ -1,0 +1,5 @@
+# arquivos temporários da montagem
+/w/
+/fonts/
+__pycache__/
+.env*
